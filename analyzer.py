@@ -1,4 +1,5 @@
 import getpass
+from zxcvbn import zxcvbn
 
 password = getpass.getpass("Password: ") #Read the password from the user without echoing it to the console
 
